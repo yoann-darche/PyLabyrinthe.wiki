@@ -159,3 +159,61 @@ Alors le caractère 'P' désignera la porte et le caractère 'p' le bouton perme
 
 Cela donnera ceci:
 ![](https://github.com/yoann-darche/PyLabyrinthe/blob/master/doc/screenshoot/Carte_001.png)
+
+Pour plus de détails sur les effet voir la page correspondante
+
+### Propriété : "Light" (optionel)
+
+Cette propriété permet de définir dans la carte des lumières qui seront permanantes ou temporaires (activées uniquement en début de partie). 
+
+La taille de la carte doit être exactement celle de la carte définissant le labyrinthe (propriété ``Carte``).
+
+L'effet lumière est disponnible que si la propriété ``IsShadowEnabled`` est positionné sur ``true``.
+
+Une méthode simple pour définir cette propriété est de copier la propriété ``"Carte"`` et de la renommer en ``"Light"`` . Ensuite vour pourrez la modifié.
+
+Dans la carte des lumières uniquement les codes ``L`` et ``T`` seront interprétés, les autres seront ignorés.
+LE code ``L`` indique une lumière permanante, le code ``T`` indique une lumière temporaire.
+
+Exemple:
+
+    "Carte"   : [
+            "+---------------------------------+",
+            "|                                 |",
+            "|   @   L                        #|",
+            "|                                 |",
+            "|                                 |",
+            "|    ZZZZZ  ZZZZZ  ZZZZZZZZZ      |",
+            "|    Z Z Z  Z   Z  Z   Z   Z      |",
+            "|    ZZZZZ  ZZZZZ  Z   Z   Z      |",
+            "|                  Z   Z   Z      |",
+            "|           ZZZZ   ZZZZZZZZZ      |",
+            "|  ZZZ      Z  Z   Z   Z   Z      |",
+            "|  Z Z      Z  Z   Z   Z   Z      |",
+            "|  ZZZ      ZZZZ   Z   Z   Z      |",
+            "|                  ZZZZZZZZZ      |",
+            "|            A                    |",
+            "+---------------------------------+"
+    ],
+	"Light" : [
+            "+---------------------------------+",
+            "|                                 |",
+            "|   @                            #|",
+            "|                                 |",
+            "|                                 |",
+            "|    ZZZZZ  ZZZZZ  ZZZZZZZZZ      |",
+            "|    Z ZLZ  Z L Z  Z   Z   Z      |",
+            "|    ZZZZZ  ZZZZZ  Z L Z L Z      |",
+            "|                  Z   Z   Z      |",
+            "| L L L    LZZZZL  ZZZZZZZZZ      |",
+            "|           Z  Z   ZL LZ   Z      |",
+            "| L   L     Z  Z   Z L Z L Z      |",
+            "|          LZZZZL  ZL LZ   Z      |",
+            "| L L L            ZZZZZZZZZ      |",
+            "|            A                    |",
+            "+---------------------------------+"
+    ],
+
+<<Insérer la copie d'écran>>
+
+
