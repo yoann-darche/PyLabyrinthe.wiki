@@ -139,7 +139,7 @@ Définit le caractère (qui sera utiliser dans la carte du labyrinthe) pour déf
 ### Propriété : "Carte"
 
 C'est la propriété qui définit la carte, c'est un tableau de chaîne de caractères qui doivent avoir toutes la même longueur. 
-Pour materialiser un mur, vous pouvez utiliser les caractères suivants (indiférament) : Z | - +
+Pour materialiser un mur, vous pouvez utiliser les caractères suivants (indiférament) : ``Z | - +``
 par exemple :
 
     +---+         ZZZZZ       +ZZZ+      +++++
