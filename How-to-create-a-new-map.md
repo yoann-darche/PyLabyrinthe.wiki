@@ -1,3 +1,133 @@
 # En Français
 
 Une map est défini dans un fichier de config en utilisant le format JSON. Une fois le fichier construit il faudra le stocker dans le répertoire ./maps
+
+## Structure du fichier
+    {
+        "NomLaby"           : "-=- S P I R A L E -=-",
+        "Theme"             : "Spirale",
+        "IsShadowEnabled"   : true,
+        "PlayerSponeCode"   : "@",
+        "MonsterSponeCode"  : "#",
+        "Carte"   : [
+                "+--------------------------------------+",
+                "| @      U          u              <  T|",
+                "|        ZZZZZZZZZZZZZ             ZZPZ|",
+                "|        <                             |",
+                "|ZZZZZ Z ZZsZZZZZZZZ                   |",
+                "|BZq Z Z  ZZZ      ZZZ                 |",
+                "|uZZ   ZZZZ    ZZ    ZZZZ              |",
+                "| Z  ZZZ    ZZZZZZZZ    ZZZ            |",
+                "|   ZZ   ZZZZ   > TZZZZ   ZZu          |",
+                "| ZZZ  ZZZ    Z ZZ^Z qZZZ  ZZ          |",
+                "|QZ   ZZ   ZRZZsZZQZ ZZ ZZ ZZ          |",
+                "| P   Z  ZZZSZZZZ     Z TZ  Z          |",
+                "|_ZZ_ZZ rZ  # S   ZZ  Z ZZZ Z          |",
+                "|       ZZ    Z  ZZ   Z ZZ  Z          |",
+                "|ZZZZZZ^Z #   ZPZZ  A ZPZZ ZZ          |",
+                "|  LZ ZQZ     Z  ZZZ  Z_Z  ZZ   ZZZZZZ |",
+                "| ZZ    Z   # Z    ZZZZ   ZZ   ZZ      |",
+                "|  Z ZZZZZ   ZZZZZ  Z   ZZZ  Z Z   ZZZZ|",
+                "|Z Z Z   ZZZZZ   ZZ    ZZ    Z <  ZZ  B|",
+                "|  Z Z Z     Z Z  ZZZZZZZ   ZZZZZ >   Z|",
+                "| ZZ Z ZZZZZ Z Z          ZZZ ZpZZZZZ  |", 
+                "|    Z     > Z ZZ     ZZZ Z   ZUZu     |",
+                "|  Z ZZ ZZ Z    Z  ZZZZ ZZZ   Z ZZZZZ_Z|",
+                "|u Z      BZ ZZLZ  <  B                |",
+                "+--------------------------------------+"
+        ],
+        
+        "Light" : [
+                "+--------------------------------------+",
+                "| @      U          u                  |",
+                "|        ZZZZZZZZZZZZZ                 |",
+                "|        <                             |",
+                "|ZZZZZ Z ZZsZZZZZZZZ                   |",
+                "|BZq Z Z  ZZZL L L ZZZ                 |",
+                "|uZZ   ZZZZ L  ZZ L  ZZZZ              |",
+                "| Z  ZZZ L LZZZZZZZZLL LZZZ            |",
+                "|   ZZ  LZZZZ   >  ZZZZ  LZZu          |",
+                "| ZZZ LZZZ    Z ZZ Z  ZZZ  ZZ          |",
+                "|QZ LLZZ   ZRZZsZZ^Z ZZ ZZLZZ          |",
+                "| P L Z  ZZZSZZZZL L  Z TZ  Z          |",
+                "|_ZZ_ZZ rZ L  S LLZZL Z ZZZLZ          |",
+                "|       ZZ LL Z LZZ L Z ZZ  Z          |",
+                "|ZZZZZZ^Z  LL ZL Z LLLZPZZLZZ          |",
+                "|  TZ ZQZ LLL Z  ZZZL Z_ZL ZZ   ZZZZZZ |",
+                "| ZZ    Z LLL Z L LZZZZ L ZZ   ZZ      |",
+                "|  Z ZZZZZ   ZZZZZ LZ L ZZZ  Z Z   ZZZZ|",
+                "|Z Z Z   ZZZZZ   ZZ LL ZZ    Z <  ZZ  B|",
+                "|  Z Z Z     Z Z  ZZZZZZZ   ZZZZZ >   Z|",
+                "| ZZ Z ZZZZZ Z Z          ZZZ ZpZZZZZ  |",
+                "|    Z     > Z ZZ     ZZZ Z   ZUZu     |",
+                "|  Z ZZ ZZ Z    Z  ZZZZ ZZZ   Z ZZZZZ_Z|",
+                "|u Z      BZ ZZT   <  B                |",
+                "+--------------------------------------+"    
+        ],
+    
+        "FXList"    : [
+            { "MapCode"     : "T", 
+              "FXHandler"   : "LabyTextFxTunnel.LTFxTunnel"},
+        
+            { "MapCode"     : "A", 
+              "FXHandler"   : "LabyTextFxAspirateur.LTFxAspirateur"},
+    
+            { "MapCode"     : "^", 
+              "FXHandler"   : "LabyTextFxSensUnique.LTFxSensUnique",
+              "FXOptions"   : { "dir" : "N" } },
+            { "MapCode"     : "_", 
+              "FXHandler"   : "LabyTextFxSensUnique.LTFxSensUnique",
+              "FXOptions"   : { "dir" : "S" } },
+            { "MapCode"     : "<", 
+              "FXHandler"   : "LabyTextFxSensUnique.LTFxSensUnique",
+              "FXOptions"   : { "dir" : "O" } },
+            { "MapCode"     : ">", 
+              "FXHandler"   : "LabyTextFxSensUnique.LTFxSensUnique",
+              "FXOptions"   : { "dir" : "E" } },
+              
+            { "MapCode"     : "P", 
+              "FXHandler"   : "LabyTextFxPorte.LTFxPorte"},
+    
+            { "MapCode"     : "Q", 
+              "FXHandler"   : "LabyTextFxPorte.LTFxPorte",
+              "FXOptions"   : { "closeTime" : 8} },
+              
+            { "MapCode"     : "R", 
+              "FXHandler"   : "LabyTextFxPorte.LTFxPorte",
+              "FXOptions"   : { "closeTime" : 4} },
+            
+            { "MapCode"     : "S", 
+              "FXHandler"   : "LabyTextFxPorteEt.LTFxPorteEt"},
+            { "MapCode"     : "U", 
+              "FXHandler"   : "LabyTextFxPorteEt.LTFxPorteEt",
+              "FXOptions"   : { "closeTime" : 90} },
+    
+            { "MapCode"     : "B", 
+              "FXHandler"   : "LabyTextFxBlackOut.LTFxBlackOut"},
+    
+            { "MapCode"     : "L", 
+              "FXHandler"   : "LabyTextFxLightOn.LTFxLightOn"} 
+              
+            ]
+    }
+
+### Propriété : "NomLaby" 
+Définit le nom d'affichage du Labyrinthe (visible dans l'interface graphique)
+* Type: Chaîne de carcatère
+* Exemple: "Le nom de mon Labyrinthe"
+### Propriété : "Theme" 
+* Type: Chaîne de carcatère
+* Exemple: "Bleu"
+
+Définit le thème graphique, fait référence à un repertoire dans ./sprite. Ce répertoire contient toute les icône, bitmap etc utilisé pour déssiner le labyrinthe.
+
+### Propriété : "IsShadowEnabled"
+* Type: Booléan
+* Exemple: false
+
+Inidque si le labyrinthe doit être découvert (cas true) ou directement visible (cas false).
+Dans le cas où le labyrinthe doit être découvert, des effets supplémentaires peuvent être utilisé : 
+* LabyTextFxBlackOut.LTFxBlackOut : Recache toutes les parties découvertes du labyrinthe, sauf partie éclairée de manière permante voir la propriété `"Light"`
+* LabyTextFxLightOn.LTFxLightOn : Eclaire tous le labyrinthe
+
+
