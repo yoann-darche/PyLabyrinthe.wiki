@@ -128,6 +128,34 @@ Définit le thème graphique, fait référence à un repertoire dans ./sprite. C
 Inidque si le labyrinthe doit être découvert (cas true) ou directement visible (cas false).
 Dans le cas où le labyrinthe doit être découvert, des effets supplémentaires peuvent être utilisé : 
 * LabyTextFxBlackOut.LTFxBlackOut : Recache toutes les parties découvertes du labyrinthe, sauf partie éclairée de manière permante voir la propriété `"Light"`
-* LabyTextFxLightOn.LTFxLightOn : Eclaire tous le labyrinthe
+* LabyTextFxLightOn.LTFxLightOn : Eclaire tout le labyrinthe
 
+### Propriété : "PlayerSponeCode" et "MonsterSponeCode"
+* Type: Chaîne de carcatère composé d'un seul caractère
+* Exemple: "#" ou "@"
+
+Définit le caractère (qui sera utiliser dans la carte du labyrinthe) pour définir le lieu d'apparation des joueurs, ou des monstres. Les lieux pourront être multiples dans la carte. 
+
+### Propriété : "Carte"
+
+C'est la propriété qui définit la carte, c'est un tableau de chaîne de caractère qui doivent avoir toute la même longueur. 
+Pour materialisé un mur, vous pouvez utiliser les caractères suivants (indiférament) : Z | - +
+par exemple :
+
+    +---+         ZZZZZ       +ZZZ+      +++++
+    |   |    ou   Z   Z  ou   |   Z  ou  +   +
+    +---+         ZZZZZ       +---Z      +++++
+
+Les autres caractère correspondrons à des effets (comme les portes, les sens uniques etc..), la propriété FXList définit les effets qui pourront être utilisé dans la carte. Chaque effet sera associé à un caractère (qui pourra être utilisé en Majuscule et minuscule dans la carte). Par exemple si nous definisson l'effet porte :
+
+    { "MapCode"     : "P", 
+      "FXHandler"   : "LabyTextFxPorte.LTFxPorte"}
+
+Alors le caractère 'P' désignera la porte et le caractère 'p' le bouton permettant d'ouvrir la porte, exemple:
+
+    +------------------+
+      p     P          |
+    +------------------+
+
+Cela donnera ceci:
 
