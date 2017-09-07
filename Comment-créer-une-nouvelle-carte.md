@@ -117,7 +117,7 @@ Définit le nom d'affichage du Labyrinthe (visible dans l'interface graphique)
 * Exemple: "Le nom de mon Labyrinthe"
 ### Propriété : "Theme" 
 * Type: Chaîne de carcatère
-* Exemple: "Bleu"
+* Exemple: "Blue"
 
 Définit le thème graphique, fait référence à un repertoire dans ./sprite. Ce répertoire contient toute les icône, bitmap etc utilisé pour déssiner le labyrinthe.
 
@@ -146,7 +146,7 @@ par exemple :
     |   |    ou   Z   Z  ou   |   Z  ou  +   +
     +---+         ZZZZZ       +---Z      +++++
 
-Les autres caractères correspondront à des effets (comme les portes, les sens uniques etc..), la propriété FXList définit les effets qui pourront être utilisés dans la carte. Chaque effet sera associé à un caractère (qui pourra être utilisé en Majuscule et minuscule dans la carte). Par exemple si nous definisson l'effet porte :
+Les autres caractères correspondront à des effets (comme les portes, les sens uniques etc..), la propriété ``FXList`` définit les effets qui pourront être utilisés dans la carte. Chaque effet sera associé à un caractère (qui pourra être utilisé en Majuscule et minuscule dans la carte). Par exemple si nous definisson l'effet porte :
 
     { "MapCode"     : "P", 
       "FXHandler"   : "LabyTextFxPorte.LTFxPorte"}
