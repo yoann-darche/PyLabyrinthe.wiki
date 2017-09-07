@@ -138,15 +138,15 @@ Définit le caractère (qui sera utiliser dans la carte du labyrinthe) pour déf
 
 ### Propriété : "Carte"
 
-C'est la propriété qui définit la carte, c'est un tableau de chaîne de caractère qui doivent avoir toute la même longueur. 
-Pour materialisé un mur, vous pouvez utiliser les caractères suivants (indiférament) : Z | - +
+C'est la propriété qui définit la carte, c'est un tableau de chaîne de caractères qui doivent avoir toutes la même longueur. 
+Pour materialiser un mur, vous pouvez utiliser les caractères suivants (indiférament) : Z | - +
 par exemple :
 
     +---+         ZZZZZ       +ZZZ+      +++++
     |   |    ou   Z   Z  ou   |   Z  ou  +   +
     +---+         ZZZZZ       +---Z      +++++
 
-Les autres caractère correspondrons à des effets (comme les portes, les sens uniques etc..), la propriété FXList définit les effets qui pourront être utilisé dans la carte. Chaque effet sera associé à un caractère (qui pourra être utilisé en Majuscule et minuscule dans la carte). Par exemple si nous definisson l'effet porte :
+Les autres caractères correspondront à des effets (comme les portes, les sens uniques etc..), la propriété FXList définit les effets qui pourront être utilisés dans la carte. Chaque effet sera associé à un caractère (qui pourra être utilisé en Majuscule et minuscule dans la carte). Par exemple si nous definisson l'effet porte :
 
     { "MapCode"     : "P", 
       "FXHandler"   : "LabyTextFxPorte.LTFxPorte"}
@@ -158,4 +158,4 @@ Alors le caractère 'P' désignera la porte et le caractère 'p' le bouton perme
     +------------------+
 
 Cela donnera ceci:
-
+![](https://github.com/yoann-darche/PyLabyrinthe/blob/master/doc/screenshoot/Carte_001.png)
