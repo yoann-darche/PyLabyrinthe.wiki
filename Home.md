@@ -11,6 +11,8 @@ I've also use the [pillow library](https://github.com/python-pillow/Pillow) in o
 # 4 Geek's
 [[How to create a new map]]
 
+[[Comment créer une nouvelle carte]]
+
 # 4 Dev
 [[Object Description]]
 
