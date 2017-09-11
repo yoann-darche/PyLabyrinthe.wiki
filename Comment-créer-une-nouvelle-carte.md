@@ -168,7 +168,7 @@ Cette propriété permet de définir dans la carte des lumières qui seront perm
 
 La taille de la carte doit être exactement celle de la carte définissant le labyrinthe (propriété ``Carte``).
 
-L'effet lumière est disponnible que si la propriété [``IsShadowEnabled``](.#propriété--isshadowenabled) est positionné sur ``true``.
+L'effet lumière est disponnible que si la propriété [``IsShadowEnabled``](#propriété--isshadowenabled) est positionné sur ``true``.
 
 Une méthode simple pour définir cette propriété est de copier la propriété ``"Carte"`` et de la renommer en ``"Light"`` . Ensuite vour pourrez la modifier.
 
