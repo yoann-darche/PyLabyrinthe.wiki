@@ -119,7 +119,7 @@ Définit le nom d'affichage du Labyrinthe (visible dans l'interface graphique)
 * Type: Chaîne de carcatère
 * Exemple: "Blue"
 
-Définit le thème graphique, fait référence à un repertoire dans ./sprite. Ce répertoire contient toute les icône, bitmap etc utilisé pour déssiner le labyrinthe.
+Définit le thème graphique, fait référence à un répertoire dans ./sprite. Ce répertoire contient toutes les icônes, bitmap (etc..) utilisés pour déssiner le labyrinthe.
 
 ### Propriété : "IsShadowEnabled"
 * Type: Booléan
