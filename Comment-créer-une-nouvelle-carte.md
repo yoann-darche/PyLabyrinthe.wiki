@@ -334,4 +334,4 @@ Dans cette exemple nous avons défini:
 <tr><td>LabyTextFxLightOn.LTFxLightOn</td><td>L</td><td></td><td></td></tr>
 </table>
 
-> Notez la possibilité de définir plusieurs fois la même calsse avec des carcatère différents. Dans ce cas les calsses opéreront de manière indépendante. Par exemple si deux classes de type ``LabyTextFxTunnel.LTFxTunnel`` sont définis alors l'échange entre les lieux de téléporation seront distincts. Pareil avec deux calsses ``LabyTextFxPorte.LTFxPorte``, les déclencheurs d'une porte n'ouvriront pas la seconde porte.
+> Notez la possibilité de définir plusieurs fois la même classe avec des carcatères différents. Dans ce cas les calsses opéreront de manière indépendante. Par exemple si deux classes de type ``LabyTextFxTunnel.LTFxTunnel`` sont définis alors l'échange entre les lieux de téléporation seront distincts. Pareil avec deux calsses ``LabyTextFxPorte.LTFxPorte``, les déclencheurs d'une porte n'ouvriront pas la seconde porte.
