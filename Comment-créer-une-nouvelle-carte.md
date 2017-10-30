@@ -324,8 +324,8 @@ Dans cette exemple nous avons défini:
 <tr><td>LabyTextFxAspirateur.LTFxAspirateur</td><td>A</td><td></td><td></td></tr>
 <tr><td>LabyTextFxSensUnique.LTFxSensUnique</td><td>^</td><td></td><td>dir=N (indique la direction Nord)</td></tr>
 <tr><td>LabyTextFxSensUnique.LTFxSensUnique</td><td>_</td><td></td><td>dir=S (indique la direction Sud)</td></tr>
-<tr><td>LabyTextFxSensUnique.LTFxSensUnique</td><td><\\</td><td></td><td>dir=O (indique la direction Ouset)</td></tr>
-<tr><td>LabyTextFxSensUnique.LTFxSensUnique</td><td>\\></td><td></td><td>dir=E (indique la direction Est)</td></tr>
+<tr><td>LabyTextFxSensUnique.LTFxSensUnique</td><td>&lt;</td><td></td><td>dir=O (indique la direction Ouset)</td></tr>
+<tr><td>LabyTextFxSensUnique.LTFxSensUnique</td><td>&gt;</td><td></td><td>dir=E (indique la direction Est)</td></tr>
 <tr><td>LabyTextFxPorte.LTFxPorte</td><td>P</td><td>p</td><td></td></tr>
 <tr><td>LabyTextFxPorte.LTFxPorte</td><td>Q</td><td>q</td><td>closeTime=8 (8s avant fermeture automatique </td></tr>
 <tr><td>LabyTextFxPorte.LTFxPorteEt</td><td>S</td><td>s</td><td></td></tr>
@@ -333,3 +333,5 @@ Dans cette exemple nous avons défini:
 <tr><td>LabyTextFxBlackOut.LTFxBlackOut</td><td>B</td><td></td><td></td></tr>
 <tr><td>LabyTextFxLightOn.LTFxLightOn</td><td>L</td><td></td><td></td></tr>
 </table>
+
+> Notez la possibilité de définir plusieurs fois la même calsse avec des carcatère différents. Dans ce cas les calsses opéreront de manière indépendante. Par exemple si deux classes de type ``LabyTextFxTunnel.LTFxTunnel`` sont définis alors l'échange entre les lieux de téléporation seront distincts. Pareil avec deux calsses ``LabyTextFxPorte.LTFxPorte``, les déclencheurs d'une porte n'ouvriront pas la seconde porte.
