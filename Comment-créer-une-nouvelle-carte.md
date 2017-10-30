@@ -213,8 +213,7 @@ Exemple:
             "|            A                    |",
             "+---------------------------------+"
     ],
-
-<<Insérer la copie d'écran>>
+![](https://github.com/yoann-darche/PyLabyrinthe/blob/master/doc/screenshoot/TestLumiere.png)
 
 ### Propriété : "FXList"
 
