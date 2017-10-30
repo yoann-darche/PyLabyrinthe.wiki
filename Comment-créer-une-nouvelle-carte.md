@@ -216,4 +216,120 @@ Exemple:
 
 <<Insérer la copie d'écran>>
 
+### Propriété : "FXList"
 
+Cette propriété permet de "déclarer" les effets qui seront utilisés dans le labyrinthe. L'idée est d'associé un carctère avec une classe d'effet. 
+
+Les classes d'effet sont prédéfinies :
+<table>
+<tr>
+<th>Classes</td>
+<th>Effets</td>
+</tr>
+<tr>
+<td>LabyTextFxTunnel.LTFxTunnel</td>
+<td>Matérialise un téléporteur.</td>
+</tr>
+<tr>
+<td>LabyTextFxTunnel.LTFxTunnelMonster</td>
+<td>Matérialise un téléporteur pour monstre uniquement.</td>
+</tr>
+<tr>
+<td>LabyTextFxAspirateur.LTFxAspirateur</td>
+<td>Matérialise l'aspirateur à monstre</td>
+</tr>
+<tr>
+<td>LabyTextFxSensUnique.LTFxSensUnique</td>
+<td>Matérialise un passage à sens unique</td>
+</tr>
+<tr>
+<td>LabyTextFxPorte.LTFxPorte</td>
+<td>Matérialise une porte (type OU logiqiue entre les déclencheurs)</td>
+</tr>
+<tr>
+<td>LabyTextFxPorte.LTFxPorteEt</td>
+<td>Matérialise une porte (type ET logique entre les déclencheurs, tous les déclencheurs doivent être actifs pour que la porte s'ouvre)</td>
+</tr>
+<tr>
+<td>LabyTextFxLightOn.LTFxLightOn</td>
+<td>Matérialise un interrupteur visible pour éclairé l'ensemble du labyrinthe</td>
+<tr>
+<td>LabyTextFxPorte.LTFxBlackOut</td>
+<td>Matérialise un interrupteur invisible pour plonger la labyrinthe dans l'ombre (nécessite IsSahdowEnabled  = True)</td>
+</tr>
+</table>
+
+La déclaration prend la forme suivante:
+
+        { "MapCode"     : "<code associé>", 
+          "FXHandler"   : "<non de la classe (tableau ci-dessus)>"
+          [ "FXOptions" : { "<nom option>" : <valeur> [, ...] } ]
+         }
+
+``MapCode`` : Correspond au caractère qui sera associé à l'effet. Ce caractère est Majuscule dans le cas d'un effet qui nécessite d'un déclancheur comme les portes par exemple. Dans le cas d'un effet sans déclancheur tel l'aspirateur ou l'effet téléporteur, le carcatère peut être minuscule ou majuscule.
+
+``FXHandle`` : Correspond à la classe d'effet (tableau ci-dessus)
+
+``FXOptions`` : Permet de positionner des valeurs optionelles pour l'effet en question. Par exemple dans le cas d'une porte, il est possible de définir un delais avant que cette dernière se referme automatiquement via l'option ``"closeTime"``.
+
+Exemple:
+
+    "FXList"    : [
+        { "MapCode"     : "T", 
+          "FXHandler"   : "LabyTextFxTunnel.LTFxTunnel"},
+        
+        { "MapCode"     : "A", 
+          "FXHandler"   : "LabyTextFxAspirateur.LTFxAspirateur"},
+          
+        { "MapCode"     : "^", 
+          "FXHandler"   : "LabyTextFxSensUnique.LTFxSensUnique",
+          "FXOptions"   : { "dir" : "N" } },
+        { "MapCode"     : "_", 
+          "FXHandler"   : "LabyTextFxSensUnique.LTFxSensUnique",
+          "FXOptions"   : { "dir" : "S" } },
+        { "MapCode"     : "<", 
+          "FXHandler"   : "LabyTextFxSensUnique.LTFxSensUnique",
+          "FXOptions"   : { "dir" : "O" } },
+        { "MapCode"     : ">", 
+          "FXHandler"   : "LabyTextFxSensUnique.LTFxSensUnique",
+          "FXOptions"   : { "dir" : "E" } },
+
+          
+        { "MapCode"     : "P", 
+          "FXHandler"   : "LabyTextFxPorte.LTFxPorte"},
+
+        { "MapCode"     : "Q", 
+          "FXHandler"   : "LabyTextFxPorte.LTFxPorte",
+          "FXOptions"   : { "closeTime" : 8} },
+        
+        { "MapCode"     : "S", 
+          "FXHandler"   : "LabyTextFxPorteEt.LTFxPorteEt"},
+        { "MapCode"     : "U", 
+          "FXHandler"   : "LabyTextFxPorteEt.LTFxPorteEt",
+          "FXOptions"   : { "closeTime" : 90} },
+		  
+        { "MapCode"     : "B", 
+          "FXHandler"   : "LabyTextFxBlackOut.LTFxBlackOut"},
+
+        { "MapCode"     : "L", 
+          "FXHandler"   : "LabyTextFxLightOn.LTFxLightOn"}   
+        ]
+
+Dans cette exemple nous avons défini:
+<table>
+<tr>
+<th>Effet</th><th>Caractère associé</th><th>Caractère déclencheure</th><th>Options</th>
+</tr>
+<tr><td>LabyTextFxTunnel.LTFxTunnel</td><td>T</td><td></td><td></td></tr>
+<tr><td>LabyTextFxAspirateur.LTFxAspirateur</td><td>A</td><td></td><td></td></tr>
+<tr><td>LabyTextFxSensUnique.LTFxSensUnique</td><td>^</td><td></td><td>dir=N (indique la direction Nord)</td></tr>
+<tr><td>LabyTextFxSensUnique.LTFxSensUnique</td><td>_</td><td></td><td>dir=S (indique la direction Sud)</td></tr>
+<tr><td>LabyTextFxSensUnique.LTFxSensUnique</td><td><\\</td><td></td><td>dir=O (indique la direction Ouset)</td></tr>
+<tr><td>LabyTextFxSensUnique.LTFxSensUnique</td><td>\\></td><td></td><td>dir=E (indique la direction Est)</td></tr>
+<tr><td>LabyTextFxPorte.LTFxPorte</td><td>P</td><td>p</td><td></td></tr>
+<tr><td>LabyTextFxPorte.LTFxPorte</td><td>Q</td><td>q</td><td>closeTime=8 (8s avant fermeture automatique </td></tr>
+<tr><td>LabyTextFxPorte.LTFxPorteEt</td><td>S</td><td>s</td><td></td></tr>
+<tr><td>LabyTextFxPorte.LTFxPorteEt</td><td>U</td><td>u</td><td>closeTime=90 (1'30s avant fermeture automatique </td></tr>
+<tr><td>LabyTextFxBlackOut.LTFxBlackOut</td><td>B</td><td></td><td></td></tr>
+<tr><td>LabyTextFxLightOn.LTFxLightOn</td><td>L</td><td></td><td></td></tr>
+</table>
